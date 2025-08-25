@@ -45,4 +45,4 @@ urls.java              → Utility for managing environment-specific URLs
 ✅ Centralized test data management
 ✅ Cleaner, maintainable code with POM
 ✅ Scalable to multiple environments without hardcoding
-✅ Automated regression checks for Facebook login flow
+✅ Automated regression checks for Facebook login flow.
